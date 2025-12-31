@@ -15,7 +15,7 @@ import {
 
 const menuItems = [
     { href: '/', label: 'Dashboard', icon: LayoutDashboard },
-    { href: '/agenda', label: 'Agenda', icon: Calendar },
+    { href: '/atendimentos', label: 'Atendimentos', icon: Calendar },
     { href: '/pacientes', label: 'Pacientes', icon: Users },
     { href: '/terapeutas', label: 'Terapeutas', icon: UserCog },
     { href: '/salas', label: 'Salas', icon: DoorOpen },
@@ -45,8 +45,8 @@ export function Sidebar() {
                                 <Link
                                     href={item.href}
                                     className={`flex items-center gap-3 px-4 py-3 rounded-lg transition-colors ${isActive
-                                            ? 'bg-orange-500 text-white'
-                                            : 'text-gray-300 hover:bg-white/10'
+                                        ? 'bg-orange-500 text-white'
+                                        : 'text-gray-300 hover:bg-white/10'
                                         }`}
                                 >
                                     <Icon className="w-5 h-5" />
